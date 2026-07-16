@@ -1,0 +1,6 @@
+requirements.txt
+.venv/
+__pycache__/
+*.pyc
+activity7_stakeholder_report.txt
+*.png
